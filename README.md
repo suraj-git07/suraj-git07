@@ -7,7 +7,7 @@
 <div align="center">
  
 ```
-Data Engineer | AI Agents & Automation | Databricks Certified Professional • SnowPro Core | PySpark • Snowflake • dbt • Airflow | AWS • Azure
+Data Engineer @Nagarro  | AI Agents & Automation | Databricks Certified Professional • SnowPro Core 
 ```
 </div> 
 
