@@ -7,7 +7,7 @@
 <div align="center">
  
 ```
-Full Stack Developer | DevOps & Data Engineering | Associate Engineer @ Nagarro | B.Tech CSE '25
+Data Engineer | AI Agents & Automation | Databricks Certified Professional • SnowPro Core | PySpark • Snowflake • dbt • Airflow | AWS • Azure
 ```
 </div> 
 
@@ -23,9 +23,9 @@ Full Stack Developer | DevOps & Data Engineering | Associate Engineer @ Nagarro 
 
 <div align="left">
 
-Data Engineer with hands-on experience in designing, building, and maintaining scalable data pipelines and cloud-native analytics platforms. Proficient in modern data engineering tools such as **Snowflake, Apache Airflow, dbt, Apache Spark / PySpark, Python, Databricks**, and **SQL**.  
+Data Engineer focused on building scalable data pipelines, cloud-native analytics platforms, and reliable data infrastructure. Experienced in designing metadata-driven ETL/ELT frameworks, data quality automation, and workflow orchestration using **PySpark, Databricks, Snowflake, dbt, Apache Airflow, Python, and SQL**.
 
-Strong DevOps background with experience in **AWS, Docker, Kubernetes, Terraform, and Linux**, along with Full Stack development skills. Passionate about building reliable, production-grade data systems and optimizing end-to-end data workflows.
+Strong foundation in **DevOps and cloud technologies**, including **AWS, Azure, Docker, Kubernetes, Terraform, and Linux**. Exploring the intersection of Data Engineering and AI by building intelligent agents for root cause analysis, pipeline monitoring, and data operations automation. Passionate about engineering production-grade systems that make data platforms more reliable, efficient, and autonomous.
 
 </div>
 
