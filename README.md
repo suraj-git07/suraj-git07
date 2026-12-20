@@ -7,7 +7,7 @@
 <div align="center">
  
 ```
-Data Engineer @Nagarro  | AI Agents & Automation | Databricks Certified Professional • SnowPro Core 
+Data Engineer @Nagarro | AI Agents & Automation | Full-Stack Developer | Databricks Certified Professional • SnowPro Core 
 ```
 </div> 
 
@@ -23,9 +23,9 @@ Data Engineer @Nagarro  | AI Agents & Automation | Databricks Certified Professi
 
 <div align="left">
 
-Data Engineer focused on building scalable data pipelines, cloud-native analytics platforms, and reliable data infrastructure. Experienced in designing metadata-driven ETL/ELT frameworks, data quality automation, and workflow orchestration using **PySpark, Databricks, Snowflake, dbt, Apache Airflow, Python, and SQL**.
+Data Engineer who builds reliable, automated data platforms, and AI agents that help run them. I design metadata-driven ETL/ELT frameworks, data quality automation and pipeline monitoring using **PySpark, Databricks, Snowflake, dbt, Apache Airflow, Python and SQL**.
 
-Strong foundation in **DevOps and cloud technologies**, including **AWS, Azure, Docker, Kubernetes, Terraform, and Linux**. Exploring the intersection of Data Engineering and AI by building intelligent agents for root cause analysis, pipeline monitoring, and data operations automation. Passionate about engineering production-grade systems that make data platforms more reliable, efficient, and autonomous.
+I am also a **full-stack developer**: I build and ship complete applications, from React / Next.js front ends to Node.js, Flask and Django back ends, with the **DevOps and cloud** skills (AWS, Azure, Docker, Kubernetes, Terraform, Linux) to deploy them. That mix is what lets me build tools end to end, not just pipelines.
 
 </div>
 
@@ -43,6 +43,12 @@ Strong foundation in **DevOps and cloud technologies**, including **AWS, Azure, 
 ![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
 
+### AI & Automation
+![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge&logo=anthropic&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0A66C2?style=for-the-badge&logoColor=white)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-2E7D32?style=for-the-badge&logoColor=white)
+
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -55,21 +61,22 @@ Strong foundation in **DevOps and cloud technologies**, including **AWS, Azure, 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 
-### Backend & APIs
+### Full-Stack: Backend & APIs
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-
-### Frontend
+### Full-Stack: Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### Databases
@@ -80,6 +87,14 @@ Strong foundation in **DevOps and cloud technologies**, including **AWS, Azure, 
 
 </div>
 
+---
+
+## 🏅 Certifications
+
+- Databricks Certified Data Engineer Professional
+- Databricks Certified Data Engineer Associate
+- Databricks Certified Associate Developer for Apache Spark
+- SnowPro Core Certification (Snowflake)
 
 ---
 
